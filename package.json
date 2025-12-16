@@ -1,0 +1,13 @@
+{
+  "name": "express-ssr-app",
+  "version": "1.0.0",
+  "description": "Simple Express SSR app",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9"
+  }
+}
